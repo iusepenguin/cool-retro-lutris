@@ -1,0 +1,3 @@
+mkdir -p build && cd build
+qmake .. && make -j$(nproc)
+./app/cool-retro-lutris
